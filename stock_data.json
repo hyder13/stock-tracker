@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-03 22:31:46",
+    "last_updated": "2026-12-04 11:49:32",
     "stocks": [
         {
             "symbol": "NVDA",
@@ -82,34 +82,34 @@
         {
             "symbol": "2330.TW",
             "name": "TAIWAN SEMICONDUCTOR MANUFACTUR",
-            "price": 2315.0,
-            "change": 0.22,
+            "price": 2260.0,
+            "change": -2.38,
             "summary": "Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and o...",
             "target_price": 3417.0,
             "recommendation": "Strong Buy",
             "analyst_count": 35,
             "inst_pct": 43.3,
-            "evaluation": "分析師看好潛在漲幅 47.6%，建議分批買進。",
+            "evaluation": "分析師看好潛在漲幅 51.2%，建議分批買進。",
             "market": "台股"
         },
         {
             "symbol": "2317.TW",
             "name": "HON HAI PRECISION INDUSTRY",
-            "price": 228.0,
-            "change": 1.79,
+            "price": 223.0,
+            "change": -2.19,
             "summary": "Hon Hai Precision Industry Co., Ltd. provides electronic manufacturing services. The company offers consumer electronics, including smartphones, featu...",
             "target_price": 340.9,
             "recommendation": "Strong Buy",
             "analyst_count": 20,
             "inst_pct": 32.0,
-            "evaluation": "分析師看好潛在漲幅 49.5%，建議分批買進。",
+            "evaluation": "分析師看好潛在漲幅 52.9%，建議分批買進。",
             "market": "台股"
         },
         {
             "symbol": "2603.TW",
             "name": "EVERGREEN MARINE CORP(TAIWAN)",
-            "price": 269.5,
-            "change": 5.27,
+            "price": 266.5,
+            "change": -1.11,
             "summary": "Evergreen Marine Corporation (Taiwan) Ltd., together with its subsidiaries, engages in the shipping carrier and agency, container terminal operations,...",
             "target_price": 279.7,
             "recommendation": "Buy",
@@ -121,27 +121,27 @@
         {
             "symbol": "3231.TW",
             "name": "WISTRON CORPORATION",
-            "price": 167.0,
-            "change": 1.21,
+            "price": 164.0,
+            "change": -1.8,
             "summary": "Wistron Corporation, together with its subsidiaries, engages in the design, manufacture, and sale of information technology products in the United Sta...",
-            "target_price": 295.625,
+            "target_price": 294.125,
             "recommendation": "Strong Buy",
             "analyst_count": 16,
             "inst_pct": 34.3,
-            "evaluation": "分析師看好潛在漲幅 77.0%，建議分批買進。",
+            "evaluation": "分析師看好潛在漲幅 79.3%，建議分批買進。",
             "market": "台股"
         },
         {
             "symbol": "2382.TW",
             "name": "QUANTA COMPUTER",
-            "price": 278.0,
-            "change": 1.65,
+            "price": 270.0,
+            "change": -2.88,
             "summary": "Quanta Computer Inc. manufactures, processes, and sells laptop computers and cloud-computing server related products in the United States, Mainland Ch...",
             "target_price": 391.85,
             "recommendation": "Buy",
             "analyst_count": 20,
             "inst_pct": 34.3,
-            "evaluation": "分析師看好潛在漲幅 41.0%，建議分批買進。",
+            "evaluation": "分析師看好潛在漲幅 45.1%，建議分批買進。",
             "market": "台股"
         }
     ]

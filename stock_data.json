@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-12 12:40:48",
+    "last_updated": "2026-12-13 10:30:43",
     "stocks": [
         {
             "symbol": "NVDA",
@@ -20,11 +20,11 @@
             "price": 349.17,
             "change": 0.37,
             "summary": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, Chin...",
-            "target_price": 409.7393,
+            "target_price": 408.23373,
             "recommendation": "Buy",
-            "analyst_count": 42,
+            "analyst_count": 43,
             "inst_pct": 44.8,
-            "evaluation": "分析師看好潛在漲幅 17.3%，建議分批買進。",
+            "evaluation": "分析師看好潛在漲幅 16.9%，建議分批買進。",
             "market": "美股"
         },
         {

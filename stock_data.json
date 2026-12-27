@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-26 03:35:46",
+    "last_updated": "2026-12-27 03:04:28",
     "stocks": [
         {
             "symbol": "NVDA",
@@ -101,7 +101,7 @@
             "target_price": 337.4,
             "recommendation": "Strong Buy",
             "analyst_count": 20,
-            "inst_pct": 31.8,
+            "inst_pct": 31.9,
             "evaluation": "分析師看好潛在漲幅 50.0%，建議分批買進。",
             "market": "台股"
         },
@@ -114,7 +114,7 @@
             "target_price": 277.6,
             "recommendation": "Buy",
             "analyst_count": 10,
-            "inst_pct": 28.1,
+            "inst_pct": 28.2,
             "evaluation": "價格接近合理區間，目標價 $277.6。",
             "market": "台股"
         },
@@ -140,7 +140,7 @@
             "target_price": 390.25,
             "recommendation": "Buy",
             "analyst_count": 20,
-            "inst_pct": 34.4,
+            "inst_pct": 34.5,
             "evaluation": "分析師看好潛在漲幅 31.8%，建議分批買進。",
             "market": "台股"
         }
